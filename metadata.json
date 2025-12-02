@@ -1,0 +1,8 @@
+{
+  "name": "Inflow AI - Interview Copilot",
+  "description": "A real-time AI interview assistant that listens to your conversation, analyzes context, and provides live suggestions and coaching using the Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
